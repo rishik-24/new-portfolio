@@ -1,3 +1,4 @@
+import AboutMe from "@/components/sections/AboutMe";
 import Landing from "@/components/sections/Landing";
 import { Metadata } from "next";
 
@@ -8,9 +9,13 @@ export const metadata: Metadata = {
 
 const page = () => {
   return (
-    <section className="">
-      <Landing />
-    </section>
+    <>
+      <section className="relative h-screen w-full">
+        <Landing />
+      </section>
+
+      <AboutMe />
+    </>
   );
 };
 

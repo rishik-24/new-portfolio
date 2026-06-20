@@ -5,6 +5,7 @@ import { motion } from "motion/react";
 import { Archivo_Black } from "next/font/google";
 import { DiaTextReveal } from "../shadcnui/dia-text-reveal";
 import { Highlighter } from "../shadcnui/highlighter";
+import ThemeToggleButton from "../ThemeToggleButton";
 
 const archivo = Archivo_Black({
   subsets: ["latin"],
